@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+codepilot.db
+generated_projects/
+.DS_Store
